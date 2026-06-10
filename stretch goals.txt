@@ -1,0 +1,3 @@
+-add a new game button
+-highlight the leader
+-change the design

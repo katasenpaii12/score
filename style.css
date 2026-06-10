@@ -1,0 +1,138 @@
+/*
+my original
+body {
+  margin: 0;
+  background: #F7E7CE;
+  font-family: Arial, Helvetica, sans-serif;
+  justify-content: center;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.black {
+  background: #3E2723;
+  padding: 36px;
+  border-radius: 10px;
+
+}
+
+.score {
+  color: #D32F2F;
+  font-size: 80px;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+}
+
+button {
+  background: whitesmoke;
+  color: burlywood;
+  margin-top: 10px;
+  border: 1px solid #8D6E63;
+  padding: 10px 16px;
+  font-weight: bolder;
+  cursor: pointer;
+  border-radius: 14px;
+}
+
+button:hover {
+  color:burlywood;
+  border-color: bisque;
+}
+
+h3 {
+  font-size: 20px;
+  letter-spacing: 2px;
+}*/
+body {
+  margin: 0;
+  background: #F7E7CE; /* Warm cream/wheat background */
+  font-family: Arial, Helvetica, sans-serif;
+  color: #3E2723; /* Deep espresso brown text */
+  
+  /* Stacks the container and the reset button vertically */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  width: 600px;
+  text-align: center;
+  margin-bottom: 30px; /* Space between board and reset button */
+}
+
+/* The Team Containers */
+h3 {
+  font-size: 28px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+}
+
+/* Leader text styling */
+#leader1, #leader2 {
+  display: block;
+  height: 20px; /* Keeps space reserved even when empty so layout doesn't jump */
+  color: #D32F2F; 
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* The score box (Rich deep brown instead of harsh black) */
+.black {
+  background: #3E2723;
+  padding: 30px 40px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* Soft premium shadow */
+}
+
+/* Crimson red digital numbers */
+.score {
+  color: #D32F2F;
+  font-size: 80px;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+}
+
+/* Point Buttons */
+button {
+  background: white;
+  color: #8D6E63;
+  margin: 5px;
+  border: 2px solid #8D6E63;
+  padding: 10px 16px;
+  font-weight: bolder;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.2s; /* Makes the hover effect smooth */
+}
+
+button:hover {
+  background: #8D6E63;
+  color: white;
+}
+
+/* Specific styling to make the Reset Button stand out */
+button[onclick="reset()"] {
+  background: #D32F2F;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  border-radius: 30px; /* Pill shaped */
+}
+
+button[onclick="reset()"]:hover {
+  background: #B71C1C;
+}

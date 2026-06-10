@@ -1,0 +1,39 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <div>
+        <h3>Home</h3>
+        <span id="leader1"></span>
+        <div class="black">
+          <span class="score" id="sc1">0</span>
+        </div>
+        <div>
+          <button onclick="add1H()">+1</button>
+          <button onclick="add2H()">+2</button>
+          <button onclick="add3H()">+3</button>
+        </div>
+      </div>
+      <div>
+        <h3>
+          GUEST
+        </h3>
+        <span id="leader2"></span>
+        <div class="black">
+          <span class="score" id="sc2">0</span>
+        </div>
+        <div>
+          <button onclick="add1G()">+1</button>
+          <button onclick="add2G()">+2</button>
+          <button onclick="add3G()">+3</button>
+        </div>
+      </div>
+    </div>
+    <div>
+      <button onclick="reset()">Reset</button>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
